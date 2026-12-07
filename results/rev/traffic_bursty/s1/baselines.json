@@ -1,0 +1,14 @@
+{
+ "scenario": "traffic_bursty",
+ "seed": 1,
+ "method": "baselines",
+ "n_edges": 23929,
+ "n_nodes": 260,
+ "build_s": 0.6466212980000001,
+ "EdgeBank_score_s": 0.023276237000000144,
+ "features_s": 0.19369584999999967,
+ "IsoForest_s": 0.6240850930000001,
+ "LogReg_s": 0.0524953159999999,
+ "peak_rss_mb": 177.1484375,
+ "rss_after_build_mb": 161.9375
+}

@@ -1,0 +1,14 @@
+{
+ "scenario": "onboard_none",
+ "seed": 0,
+ "method": "baselines",
+ "n_edges": 25570,
+ "n_nodes": 260,
+ "build_s": 0.852309537,
+ "EdgeBank_score_s": 0.018860559000000165,
+ "features_s": 0.17832133900000002,
+ "IsoForest_s": 0.620819628,
+ "LogReg_s": 0.03993172600000028,
+ "peak_rss_mb": 177.2265625,
+ "rss_after_build_mb": 163.484375
+}

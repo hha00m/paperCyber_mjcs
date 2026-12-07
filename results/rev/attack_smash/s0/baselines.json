@@ -1,0 +1,14 @@
+{
+ "scenario": "attack_smash",
+ "seed": 0,
+ "method": "baselines",
+ "n_edges": 25670,
+ "n_nodes": 260,
+ "build_s": 0.8278015539999999,
+ "EdgeBank_score_s": 0.01857437899999992,
+ "features_s": 0.17877593299999983,
+ "IsoForest_s": 0.649776385,
+ "LogReg_s": 0.05358664199999996,
+ "peak_rss_mb": 178.2265625,
+ "rss_after_build_mb": 163.41796875
+}

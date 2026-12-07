@@ -1,0 +1,17 @@
+{
+ "scenario": "hosts_large",
+ "seed": 1,
+ "method": "light",
+ "n_edges": 54771,
+ "n_nodes": 520,
+ "build_s": 1.845623355,
+ "train_s": 525.502183651,
+ "n_train_edges": 27700,
+ "score_s": 22.549346979999996,
+ "us_per_edge_score": 411.7023055996786,
+ "params_used": 14593,
+ "params_total": 28385,
+ "state_bytes": 1901120,
+ "peak_rss_mb": 245.65625,
+ "rss_after_build_mb": 178.6015625
+}

@@ -1,0 +1,33 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage[linesnumbered,ruled,vlined]{algorithm2e}
+\begin{document}
+\begin{minipage}{15.2cm}
+\begin{algorithm}[H]
+\DontPrintSemicolon
+\SetKwInOut{Input}{Input}\SetKwInOut{Output}{Output}
+\Input{event stream $\mathcal{S}=\{(t,i,j,e_{ij})\}$ in time order; train cut $T_{\mathrm{tr}}$; neighbours $K$; epochs $E$}
+\Output{anomaly scores $a_{ij}(t)$ for every test-window edge}
+initialise parameters $\Theta$, node memory $s_i\!\leftarrow\!0$, id embeddings $\eta$\;
+\For{$\mathrm{epoch}=1$ \KwTo $E$}{
+  reset memory $s_i\!\leftarrow\!0$ and pending messages $\rho_i\!\leftarrow\!\varnothing$\;
+  \ForEach{$(t,i,j,e_{ij})\in\mathcal{S}$ \textbf{with} $t<T_{\mathrm{tr}}$ \textbf{(mini-batched)}}{
+    $s_i\!\leftarrow\!\mathrm{GRU}(\rho_i,s_i)$;\ \ $s_j\!\leftarrow\!\mathrm{GRU}(\rho_j,s_j)$ \tcp*{apply msgs from earlier events}
+    $z_i,z_j\!\leftarrow\!$ TemporalAttn$(i,t),$ TemporalAttn$(j,t)$ \tcp*{Eq.\,(4)--(5)}
+    sample negative $j^-$;\ \ accumulate $\mathcal{L}$ from $p_{ij},p_{ij^-}$ \tcp*{Eq.\,(6)--(7)}
+    stash new messages $\rho_i,\rho_j$; append $j\!\in\!\mathcal{N}_i^{K}$, $i\!\in\!\mathcal{N}_j^{K}$\;
+    \If{batch full}{$\Theta\!\leftarrow\!\Theta-\alpha\,\mathrm{Adam}(\nabla_\Theta\mathcal{L})$; reset batch\;}
+  }
+}
+reset memory; $\rho_i\!\leftarrow\!\varnothing$\;
+\ForEach{$(t,i,j,e_{ij})\in\mathcal{S}$}{
+  $s_i\!\leftarrow\!\mathrm{GRU}(\rho_i,s_i),\ s_j\!\leftarrow\!\mathrm{GRU}(\rho_j,s_j)$\;
+  $a_{ij}(t)\!\leftarrow\!1-p_{ij}(t)$ \tcp*{score \emph{before} updating with this edge}
+  stash $\rho_i,\rho_j$; update neighbours and $s_{last}$\;
+}
+\Return $\{a_{ij}(t): t\ge T_{\mathrm{tr}}\}$\;
+\caption{Streaming TGN training and anomaly scoring}
+\end{algorithm}
+\end{minipage}
+\end{document}

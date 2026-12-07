@@ -1,0 +1,14 @@
+{
+ "scenario": "attack_stealthy",
+ "seed": 0,
+ "method": "baselines",
+ "n_edges": 25670,
+ "n_nodes": 260,
+ "build_s": 0.8945162469999999,
+ "EdgeBank_score_s": 0.018733806999999825,
+ "features_s": 0.18970173700000004,
+ "IsoForest_s": 0.6844267750000004,
+ "LogReg_s": 0.046613257000000186,
+ "peak_rss_mb": 178.328125,
+ "rss_after_build_mb": 163.41796875
+}

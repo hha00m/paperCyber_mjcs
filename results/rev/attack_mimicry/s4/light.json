@@ -1,0 +1,17 @@
+{
+ "scenario": "attack_mimicry",
+ "seed": 4,
+ "method": "light",
+ "n_edges": 26230,
+ "n_nodes": 260,
+ "build_s": 0.8568086960000003,
+ "train_s": 247.494645276,
+ "n_train_edges": 13173,
+ "score_s": 10.314662867000038,
+ "us_per_edge_score": 393.2391485703408,
+ "params_used": 10433,
+ "params_total": 24225,
+ "state_bytes": 950560,
+ "peak_rss_mb": 235.92578125,
+ "rss_after_build_mb": 163.8671875
+}

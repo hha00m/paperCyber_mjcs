@@ -1,0 +1,17 @@
+{
+ "scenario": "attack_stealthy",
+ "seed": 1,
+ "method": "id_only",
+ "n_edges": 28774,
+ "n_nodes": 260,
+ "build_s": 0.9133782100000001,
+ "train_s": 177.34090698,
+ "n_train_edges": 14190,
+ "score_s": 4.303038643999997,
+ "us_per_edge_score": 149.54607089733778,
+ "params_used": 8865,
+ "params_total": 24225,
+ "state_bytes": 35360,
+ "peak_rss_mb": 210.2734375,
+ "rss_after_build_mb": 164.48046875
+}

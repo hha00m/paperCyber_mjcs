@@ -1,0 +1,14 @@
+{
+ "scenario": "traffic_drift",
+ "seed": 3,
+ "method": "baselines",
+ "n_edges": 26434,
+ "n_nodes": 260,
+ "build_s": 0.882130672,
+ "EdgeBank_score_s": 0.021039280000000105,
+ "features_s": 0.1961455019999998,
+ "IsoForest_s": 0.6473211070000002,
+ "LogReg_s": 0.03886537999999984,
+ "peak_rss_mb": 179.28515625,
+ "rss_after_build_mb": 164.02734375
+}

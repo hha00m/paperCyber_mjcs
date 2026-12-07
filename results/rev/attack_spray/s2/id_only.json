@@ -1,0 +1,17 @@
+{
+ "scenario": "attack_spray",
+ "seed": 2,
+ "method": "id_only",
+ "n_edges": 27407,
+ "n_nodes": 260,
+ "build_s": 0.9865127379999998,
+ "train_s": 177.23424653100003,
+ "n_train_edges": 13755,
+ "score_s": 4.471867634000006,
+ "us_per_edge_score": 163.16516342540248,
+ "params_used": 8865,
+ "params_total": 24225,
+ "state_bytes": 35360,
+ "peak_rss_mb": 209.05859375,
+ "rss_after_build_mb": 164.296875
+}

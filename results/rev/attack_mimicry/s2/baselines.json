@@ -1,0 +1,14 @@
+{
+ "scenario": "attack_mimicry",
+ "seed": 2,
+ "method": "baselines",
+ "n_edges": 26807,
+ "n_nodes": 260,
+ "build_s": 0.830579269,
+ "EdgeBank_score_s": 0.021493272999999924,
+ "features_s": 0.20769168300000018,
+ "IsoForest_s": 0.6203055979999998,
+ "LogReg_s": 0.038401831000000275,
+ "peak_rss_mb": 179.109375,
+ "rss_after_build_mb": 163.67578125
+}

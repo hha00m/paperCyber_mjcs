@@ -1,0 +1,17 @@
+{
+ "scenario": "traffic_drift",
+ "seed": 0,
+ "method": "id_only",
+ "n_edges": 25716,
+ "n_nodes": 260,
+ "build_s": 0.8887680740000001,
+ "train_s": 166.16540948099998,
+ "n_train_edges": 12991,
+ "score_s": 3.8626378399999908,
+ "us_per_edge_score": 150.20368019909748,
+ "params_used": 8865,
+ "params_total": 24225,
+ "state_bytes": 35360,
+ "peak_rss_mb": 208.671875,
+ "rss_after_build_mb": 163.62109375
+}

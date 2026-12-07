@@ -1,0 +1,17 @@
+{
+ "scenario": "traffic_bursty",
+ "seed": 2,
+ "method": "id_only",
+ "n_edges": 22405,
+ "n_nodes": 260,
+ "build_s": 0.6484734619999999,
+ "train_s": 137.4126402,
+ "n_train_edges": 11507,
+ "score_s": 3.1145933630000115,
+ "us_per_edge_score": 139.01331680428527,
+ "params_used": 8865,
+ "params_total": 24225,
+ "state_bytes": 35360,
+ "peak_rss_mb": 208.03125,
+ "rss_after_build_mb": 161.18359375
+}

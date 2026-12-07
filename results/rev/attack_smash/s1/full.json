@@ -1,0 +1,17 @@
+{
+ "scenario": "attack_smash",
+ "seed": 1,
+ "method": "full",
+ "n_edges": 28774,
+ "n_nodes": 260,
+ "build_s": 1.223345667,
+ "train_s": 506.51345218800003,
+ "n_train_edges": 14190,
+ "score_s": 31.990929652000034,
+ "us_per_edge_score": 1111.799876694239,
+ "params_used": 24225,
+ "params_total": 24225,
+ "state_bytes": 1185600,
+ "peak_rss_mb": 236.99609375,
+ "rss_after_build_mb": 164.67578125
+}

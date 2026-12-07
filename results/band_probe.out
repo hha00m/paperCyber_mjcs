@@ -1,0 +1,6 @@
+max |diff| vs stored scores: 0.0
+band score 0.45280564593982464 edges in band (test) 1574 malicious in band 7
+decoder hidden layer fully inactive: in band 0.9993646759847522  outside band (test) 0.0
+active units src/dst embedding in band [11.60673443  8.73888183] outside [ 7.99648876 10.34199438]
+dst is shared server in band 0.009529860228716646 outside 0.6890800561797753
+role in band [ 102 1472    0] lt [   0  102 1472    0    0]

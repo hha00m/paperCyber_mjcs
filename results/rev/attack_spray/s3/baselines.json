@@ -1,0 +1,14 @@
+{
+ "scenario": "attack_spray",
+ "seed": 3,
+ "method": "baselines",
+ "n_edges": 26889,
+ "n_nodes": 260,
+ "build_s": 1.001373969,
+ "EdgeBank_score_s": 0.021621837999999727,
+ "features_s": 0.21769496399999966,
+ "IsoForest_s": 0.6882449740000003,
+ "LogReg_s": 0.05241113300000011,
+ "peak_rss_mb": 180.03125,
+ "rss_after_build_mb": 164.3046875
+}

@@ -1,0 +1,14 @@
+{
+ "scenario": "hosts_small",
+ "seed": 1,
+ "method": "baselines",
+ "n_edges": 15020,
+ "n_nodes": 150,
+ "build_s": 0.5274326160000002,
+ "EdgeBank_score_s": 0.012887968999999888,
+ "features_s": 0.1436530420000004,
+ "IsoForest_s": 0.582450803,
+ "LogReg_s": 0.03671458400000027,
+ "peak_rss_mb": 168.3671875,
+ "rss_after_build_mb": 157.65625
+}

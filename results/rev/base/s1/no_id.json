@@ -1,0 +1,17 @@
+{
+ "scenario": "base",
+ "seed": 1,
+ "method": "no_id",
+ "n_edges": 28391,
+ "n_nodes": 260,
+ "build_s": 0.967635193,
+ "train_s": 493.766511749,
+ "n_train_edges": 14299,
+ "score_s": 27.885416609999993,
+ "us_per_edge_score": 982.1921246169558,
+ "params_used": 20065,
+ "params_total": 24225,
+ "state_bytes": 1152320,
+ "peak_rss_mb": 237.02734375,
+ "rss_after_build_mb": 164.4375
+}
